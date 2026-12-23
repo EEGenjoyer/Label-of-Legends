@@ -1,0 +1,35 @@
+# Build products and local settings
+/build/
+/dist/
+/app/
+bin/
+obj/
+.vs/
+*.user
+*.exe
+*.dll
+*.zip
+.env
+.env.*
+
+# Private study materials and generated exercises
+Library/
+Sessions/
+Backups/
+*.pdf
+
+# Keep imported content out of the public tree
+Originals/
+archive/
+*.html
+*.htm
+*.png
+*.jpg
+*.jpeg
+!Samples/Animal_cell_en.png
+!Samples/Animal_cell_fr.png
+!assets/file-code.png
+!assets/file-image.png
+!assets/file-text.png
+!assets/folder.png
+!Licences/PDFium/licenses/rust-library.html

@@ -1,0 +1,16 @@
+﻿Label of Legends — prototype étudiant
+PDFium (The PDFium Authors), Windows x64, bblanchon.PDFium.Win32 161.0.8218
+https://github.com/bblanchon/pdfium-binaries
+Voir PDFium-LICENSE.txt et Apache-2.0.txt.
+Lucide, icônes et pointeurs adaptés (couleurs, remplissage, dimensions).
+https://lucide.dev/ — voir Lucide-LICENSE.txt.
+
+PDFium Windows x64, chromium/8218
+https://github.com/bblanchon/pdfium-binaries/releases/tag/chromium/8218
+The distribution contains the unmodified Windows x64 PDFium library.
+NuGet package: bblanchon.PDFium.Win32 161.0.8218 (Apache-2.0 metadata).
+Packaging: see PDFium/LICENSE. Component terms: see PDFium/licenses/.
+These third-party materials retain their own licences.
+
+This software is based in part on the work of the Independent JPEG Group.
+This software is based in part on the work of the FreeType Team.

@@ -1,0 +1,114 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Label of Legends · Schémas interactifs</title><style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f5;color:#183345;font:16px system-ui,sans-serif}header,main{max-width:1120px;margin:auto;padding:24px}header{padding-bottom:12px}h1{font-size:clamp(25px,4vw,38px);margin:5px 0}p{line-height:1.6}.eyebrow{color:#397070;font-size:12px;letter-spacing:2px;font-weight:700}nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}button{font:inherit;cursor:pointer;border:1px solid #c3d3db;border-radius:10px;background:white;color:#183345;padding:11px 16px}button:hover{border-color:#237c79}button:focus-visible,input:focus-visible{outline:3px solid #f6b955;outline-offset:3px}nav button[aria-current=true],.primary{background:#176863;color:white;border-color:#176863}.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.score{font-weight:750;margin-left:auto}progress{width:100%;height:9px;accent-color:#176863}article{background:white;border-radius:20px;padding:22px;box-shadow:0 8px 30px #1733460a}h2{font-size:21px;margin:0 0 10px}.stage{position:relative;overflow:hidden;margin:14px auto;background:#fff;max-height:none}.stage img{position:absolute;max-width:none;pointer-events:none}.mask{position:absolute;background:#fff;display:flex;align-items:center;justify-content:center}.spot{width:100%;height:100%;min-height:20px;padding:0 3px;border:1px dashed #5e858d;border-radius:5px;font-size:clamp(10px,1.1vw,14px);background:#f4fafb;color:#234959;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.spot.done{background:#e8f1f5;border-style:solid}.spot.good{background:#e1f5e9;border:2px solid #2b8754}.spot.bad{background:#fff0e6;border:2px solid #b85b27}.number{font-size:11px;font-weight:bold;margin-right:4px}.note{color:#52707c;font-size:13px}.feedback{padding:14px;background:#f1f6f8;border-radius:12px;margin:15px 0;white-space:pre-line}.correction{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;padding-left:25px}.correction li{padding:7px;font-size:14px}dialog{width:min(92vw,500px);border:0;border-radius:18px;padding:26px;color:#183345;box-shadow:0 20px 80px #0004}dialog::backdrop{background:#123b4c77}input{width:100%;font:inherit;padding:13px;border:1px solid #9db9c4;border-radius:8px;margin:14px 0}label{display:block;font-weight:600}.dialog-actions{display:flex;gap:8px;justify-content:flex-end}footer{font-size:12px;color:#617985;margin-top:25px}#status{min-height:24px} @media(max-width:650px){header,main{padding:14px}article{padding:12px}nav button{flex:1;padding:9px;font-size:13px}.score{width:100%;margin:5px 0}.spot{font-size:10px}.stage{min-width:480px}.drawing-scroll{overflow-x:auto}.note.mobile{display:block}} @media print{nav,.tools,dialog,footer{display:none}body{background:white}article{box-shadow:none}.stage{break-inside:avoid}}
+.drawing-scroll{overflow-x:auto;max-width:100%}.stage{margin:14px 0;max-height:none}.zoomtools{display:flex;gap:12px;align-items:center;margin:18px 0}.zoomtools select{font:inherit;padding:6px;border:1px solid #aac2ca;border-radius:6px;background:white}@media screen {
+  :root {
+    color-scheme:dark;
+    --canvas:#101622; --panel:#192233; --raised:#253246; --edge:#42546e;
+    --ink:#edf1fa; --muted:#bdcada; --cyan:#65e8fa; --purple:#c4acff;
+    background:var(--canvas); color:var(--ink); accent-color:var(--purple)
+  }
+  body {background:var(--canvas);color:var(--ink)}
+  article:not(:has(iframe)),dialog,.panel,.card,details,#history,.image-tile,#tray {
+    color:var(--ink);background:var(--panel);border:1px solid var(--edge);box-shadow:0 10px 24px #06091138
+  }
+  #tray {border:1px solid var(--purple);border-radius:20px}
+  dialog::backdrop {background:#070b15cc}
+  h1,h3,label,.question-text {color:var(--ink)}
+  h2,.brand,.card a,.notice a,#source a,#timer,#message,a {color:var(--cyan)}
+  .eyebrow,.score,.section-head small,summary {color:var(--purple)}
+  .local,.muted,.note,footer,.view-label,#source,#progressLabel,.card p {color:var(--muted)}
+  .feedback,.notice,.criterion,figure,#source details,.correction,.answer-choice.choice-neutral {
+    background:var(--raised);color:var(--ink);border-color:var(--edge)
+  }
+  button:not(.spot),nav a,.zoomtools select,select,input,textarea,.answer-choice {
+    color:var(--ink);background:var(--raised);border-color:var(--edge)
+  }
+  input,textarea,select {background:var(--canvas);accent-color:var(--purple)}
+  #answer {color:var(--ink);background:var(--canvas);border:1px solid var(--edge)}
+  button:not(.spot):hover:not(:disabled),nav a:hover,.answer-choice:hover:not(:disabled) {
+    background:#332953;color:var(--ink);border-color:var(--purple)
+  }
+  nav button[aria-current=true],nav a[aria-current=page],button.primary,.answer-choice.is-selected {
+    color:var(--canvas);background:var(--cyan);border-color:var(--cyan)
+  }
+  button:disabled {opacity:.65}
+  :focus-visible {outline:3px solid var(--purple);outline-offset:3px}
+  progress,.criterion input {accent-color:var(--cyan)}
+  .drawing-scroll {border-color:var(--edge)}
+  .stage {color-scheme:light;color:#183345;border-radius:10px}
+  .stage .spot {color:#172f3c}
+  .answer-choice.choice-right,button.right:not(.spot),.right {background:#15453e;color:#a6f6dd;border-color:#73e0be}
+  .answer-choice.choice-wrong,button.wrong:not(.spot),.wrong {background:#552c3c;color:#ffd2dc;border-color:#ff91ad}
+  .answer-choice.choice-missed {background:#4b3b22;color:#feedba;border-color:#f6b955}
+  .mark-right {color:#80e7c7}
+  .mark-wrong {color:#ffabbf}
+  iframe {background:var(--canvas);border:1px solid var(--edge)}
+}
+@media screen {
+  section + nav a {padding:6px 12px;border-radius:10px;color:var(--purple)}
+  .section-head h2, .play-head h2 {color:var(--cyan)}
+}
+.tray-row {display:flex;align-items:center;gap:6px;padding:10px 8px;background:var(--raised);border-radius:10px;margin:6px 0}
+.tray-row span {flex:1;cursor:grab;overflow-wrap:anywhere}
+#tray .tray-row button {width:30px;padding:4px;margin:0;color:var(--purple)}
+.insert-before {box-shadow:0 -3px var(--cyan)}
+.insert-after {box-shadow:0 3px var(--cyan)}
+
+/* Use identical pointer silhouettes and hotspots in Windows and browser sessions. */
+html, body, body * {cursor:url("../_Training/assets/point.cur") 2 2, pointer !important}
+body input:not([type]), body input:is([type=text],[type=search],[type=email],[type=number],[type=password],[type=url],[type=tel]), body textarea, body [contenteditable=true] {cursor:text !important}
+body .diagram-drag, body .diagram-drag :is(h3,p) {cursor:url("../_Training/assets/open.cur") 16 15, grab !important;user-select:none;touch-action:none}
+html.holding-diagram, html.holding-diagram body, html.holding-diagram body * {cursor:url("../_Training/assets/closed.cur") 16 15, grabbing !important;user-select:none}
+.drag-preview {position:fixed;left:0;top:0;pointer-events:none;z-index:10000;max-width:260px;padding:8px 14px;border:1px solid var(--purple);border-radius:12px;background:var(--raised);color:var(--ink)}
+#tray.drop-target {border-color:var(--cyan)}
+button.primary:hover:not(:disabled), nav button[aria-current=true]:hover:not(:disabled),
+nav a[aria-current=page]:hover, #tray #launchAll:hover:not(:disabled),
+.answer-choice.is-selected:hover:not(:disabled) {
+  background:var(--purple);border-color:var(--purple);color:var(--canvas)
+}
+</style><header><div class="eyebrow">ENTRAÎNEMENT HORS LIGNE</div><h1>Label of Legends</h1><p>Cliquez sur un repère, saisissez votre réponse et validez avec Entrée. </p><nav id="tabs" aria-label="Choisir un schéma"></nav><div class="tools"><button class="primary" id="check">Vérifier mes réponses</button><button id="reveal">Afficher la correction</button><button id="reset">Recommencer</button><span class="score" id="score">Score : à calculer / __TOTAL__</span></div><p class="note" id="progressLabel"></p><progress id="progress" max="__TOTAL__" value="0" aria-label="Nombre de légendes renseignées"></progress></header><main><article><h2 id="title"></h2><p class="note">1 point par bonne réponse · Accents et majuscules indifférents.</p><div class="drawing-scroll"><div class="zoomtools"><label for="zoom">Taille de la figure</label><select id="zoom"><option value="0.75">75 %</option><option value="1" selected>100 %</option><option value="1.25">125 %</option><option value="1.5">150 %</option><option value="2">200 %</option></select></div><div class="drawing-scroll"><div class="stage" id="stage"></div></div></div><div id="status" role="status" aria-live="polite"></div><div id="feedback"></div><ol id="correction" class="correction" hidden></ol></article><div id="credit"></div><footer>Usage local et hors connexion. Les réponses restent dans cette session.</footer></main><dialog id="editor"><form id="answerForm"><h2 id="editorTitle"></h2><label for="answer">Votre légende</label><input id="answer" autocomplete="off" spellcheck="false"><div class="dialog-actions"><button type="button" id="cancel">Annuler</button><button class="primary" type="submit">Enregistrer</button></div></form></dialog><dialog id="resetDialog"><h2>Recommencer l’entraînement ?</h2><p>Les réponses enregistrées et le score seront effacés.</p><div class="dialog-actions"><button id="keep">Conserver mes réponses</button><button class="primary" id="confirmReset">Recommencer</button></div></dialog><script>
+const slides = __DATA__;
+
+const total=slides.reduce((n,s)=>n+s.answers.length,0);
+let state={values:slides.map(s=>s.answers.map(()=>'')),checked:false,revealed:false,active:0},editing=null,opener=null;
+
+const $=id=>document.getElementById(id);
+function normalize(v){return v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/²/g,'2').replace(/⁺/g,'+').replace(/\s+/g,' ').trim()}
+function correct(i,j){const expected=slides[i].numeric?.[j]??null;if(expected!==null){const raw=state.values[i][j].trim().replace(/,/g,'.').replace(/[µμ]/g,'u');const m=raw.match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?)\s*(mM|uM|nM|M)?$/i);if(!m)return false;const unit=m[2]||'mM',scale=unit==='M'?1000:unit.toLowerCase()==='um'?0.001:unit.toLowerCase()==='nm'?0.000001:1;return Math.abs(Number(m[1])*scale-expected)<=Math.max(1e-12,Math.abs(expected)*1e-9)}
+ const s=slides[i],v=state.values[i],answer=normalize(v[j]);
+ if(!answer)return false;
+ const matches=a=>a.some(x=>normalize(x)===answer);
+ const group=(s.groups||[]).find(([start,end])=>start<=j&&j<=end);
+ if(!group)return matches(s.answers[j]);
+ const aliases=s.answers.slice(group[0],group[1]+1).find(matches);
+ return !!aliases&&!v.slice(group[0],j).some(x=>aliases.some(a=>normalize(a)===normalize(x)));
+}
+function save(){}
+function statistics(){let filled=0,score=0;slides.forEach((s,i)=>s.answers.forEach((_,j)=>{if(state.values[i][j].trim())filled++;if(correct(i,j))score++}));return{filled,score}}
+function edit(i,j,button){editing=[i,j];opener=button;$('editorTitle').textContent=`Figure ${i+1} · Repère ${j+1}`;$('answer').value=state.values[i][j];$('editor').showModal();$('answer').focus();$('answer').select()}
+function render(){
+ $('tabs').replaceChildren();slides.forEach((s,i)=>{const b=document.createElement('button');b.textContent=`${i+1}. ${s.title}`;b.setAttribute('aria-current',String(state.active===i));b.onclick=()=>{state.active=i;save();render()};$('tabs').append(b)});
+ const i=state.active,s=slides[i],[x0,y0,x1,y1]=s.crop,cw=x1-x0,ch=y1-y0,stage=$('stage');$('title').textContent=`${i+1}. ${s.title}`;stage.replaceChildren();stage.style.aspectRatio=`${cw}/${ch}`;stage.style.maxWidth='none';stage.style.width=(1024*Number($('zoom').value))+'px';
+ const img=document.createElement('img');img.src=s.image;img.alt='Schéma du cours à légender ; les légendes sont remplacées par des repères cliquables.';Object.assign(img.style,{left:`${-x0/cw*100}%`,top:`${-y0/ch*100}%`,width:`${s.w/cw*100}%`,height:`${s.h/ch*100}%`});stage.append(img);
+ function box(rect){const[a,b,c,d]=rect,div=document.createElement('div');div.className='mask';Object.assign(div.style,{left:`${(a-x0)/cw*100}%`,top:`${(b-y0)/ch*100}%`,width:`${(c-a)/cw*100}%`,height:`${(d-b)/ch*100}%`});stage.append(div);return div}
+
+ (s.blanks||[]).forEach(box);
+ s.masks.forEach((r,j)=>{const mask=box(r),b=document.createElement('button'),v=state.values[i][j];b.className='spot'+(v?' done':'')+(state.checked?(correct(i,j)?' good':' bad'):'');b.textContent=`${j+1}. ${v||'…'}`;b.setAttribute('aria-label',`Repère ${j+1} : ${v||'à compléter'}${state.checked?(correct(i,j)?', correct':', à revoir'):''}`);b.title=v||`Compléter le repère ${j+1}`;b.onclick=()=>edit(i,j,b);mask.append(b)});
+ (s.extras||[]).forEach((list,j)=>(list||[]).forEach(rect=>{
+  const b=document.createElement('button');b.className='spot';b.textContent=String(j+1);b.onclick=()=>edit(i,j,b);box(rect).append(b);
+ }));
+ $('credit').textContent=s.credit||'';
+ const{filled,score}=statistics();$('score').textContent=state.checked?`Score : ${score} / ${total} (${Math.round(score/total*100)} %)`:`Score : à calculer / ${total}`;$('progress').value=filled;$('progressLabel').textContent=`${filled} / ${total} légendes renseignées · Figure ${i+1} sur ${slides.length}`;
+ $('feedback').className=state.checked?'feedback':'';$('feedback').textContent=state.checked?`Cette figure : ${s.answers.filter((_,j)=>correct(i,j)).length} / ${s.answers.length} bonnes réponses.\nVert : correct. Orange : réponse à revoir ou manquante. Les réponses non renseignées valent 0 point.`:'';
+ $('correction').replaceChildren();$('correction').hidden=!state.revealed;if(state.revealed)s.answers.forEach((a,j)=>{const li=document.createElement('li');li.textContent=a[0];$('correction').append(li)});$('reveal').textContent=state.revealed?'Masquer la correction':'Afficher la correction';
+}
+$('zoom').onchange=()=>render();
+$('answerForm').onsubmit=e=>{e.preventDefault();const[i,j]=editing;state.values[i][j]=$('answer').value.trim();save();$('editor').close();render();$('stage').querySelectorAll('.spot')[j].focus();$('status').textContent=`Réponse ${j+1} enregistrée.`};
+$('cancel').onclick=()=>$('editor').close();$('editor').addEventListener('close',()=>{if(opener?.isConnected)opener.focus()});
+$('check').onclick=()=>{state.checked=true;save();render();$('status').textContent='Toutes les réponses ont été vérifiées. Le score porte sur toute la session.'};
+$('reveal').onclick=()=>{state.revealed=!state.revealed;save();render()};
+$('reset').onclick=()=>$('resetDialog').showModal();$('keep').onclick=()=>$('resetDialog').close();$('confirmReset').onclick=()=>{state={values:slides.map(s=>s.answers.map(()=>'')),checked:false,revealed:false,active:0};save();$('resetDialog').close();render();$('status').textContent='Nouvel entraînement prêt.'};if((window.NEURO_FRESH_SESSION===true||new URLSearchParams(location.search).has('fresh')||/^#fresh=[a-f0-9]{32}$/.test(location.hash)))save();render();
+</script></html>
+
+
+

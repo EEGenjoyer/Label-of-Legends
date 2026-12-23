@@ -1,0 +1,3 @@
+
+# Preserve upstream bytes for licence verification on Windows.
+Licences/PDFium/** -text
